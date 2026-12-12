@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ranchimall.peercloud",
+    "sha256_cert_fingerprints": [
+      "1C:5C:5A:7D:DF:D1:66:89:CC:AB:6D:89:63:0E:33:F7:1A:CE:4C:FB:A9:0D:39:A2:AA:9A:7F:F1:24:41:DA:A9"
+    ]
+  }
+}]
